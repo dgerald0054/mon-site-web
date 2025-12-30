@@ -1,0 +1,133 @@
+
+/* ===== RÉINITIALISATION ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== STYLE GLOBAL ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+/* ===== EN-TÊTE ===== */
+
+header {
+    background-color: #128adf;
+    color: rgb(0, 0, 0);
+    padding: 30px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+footer {
+    background-color: #128adf;
+    color: rgb(0, 0, 0);
+    padding: 30px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 10px;
+}
+
+img {
+    display: block;
+    height: auto;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 8px;
+}
+
+/* ===== CONTENEUR ===== */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* ===== BOUTONS VERTICAUX ===== */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.menu a {
+    background-color: #1e3799;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    text-align: center;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.menu a:hover {
+    background-color: #4a69bd;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    background-color: rgb(202, 206, 210);
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* ===== TITRES ===== */
+
+h1 {
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #4a69bd;
+}
+
+/* ===== LISTES ===== */
+ul {
+    margin-left: 25px;
+    margin-bottom: 15px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* ===== LIENS EXTERNES ===== */
+.external-links a {
+    display: block;
+    color: #128adf;
+    margin-bottom: 8px;
+    text-decoration: none;
+}
+
+.external-links a:hover {
+    text-decoration: underline;
+}
+
+/* ===== BOUTON RETOUR ===== */
+.back {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #1e3799;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 22px;
+    }
+}
